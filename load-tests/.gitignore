@@ -1,0 +1,23 @@
+# Load test results
+results/*.json
+results/*.html
+results/*.txt
+results/*.csv
+
+# Keep the .gitkeep file
+!results/.gitkeep
+
+# Test data images (don't commit large files)
+test-data/*.jpg
+test-data/*.png
+test-data/*.jpeg
+
+# Keep the README
+!test-data/README.md
+
+# Environment files
+.env.loadtest
+
+# Temporary files
+*.tmp
+*.log
