@@ -1,0 +1,32 @@
+# CodeRabbit Configuration
+language: en-US
+early_access: false
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!**/*.lock"
+    - "!**/*.json"
+    - "!**/package-lock.json"
+    - "!**/node_modules/**"
+    - "!**/.next/**"
+  path_instructions:
+    - path: "app/**/*.tsx"
+      instructions: "Review for Next.js App Router best practices, React patterns, and accessibility"
+    - path: "components/**/*.tsx"
+      instructions: "Check component reusability, prop types, and React best practices"
+    - path: "lib/**/*.ts"
+      instructions: "Focus on type safety, error handling, and security"
+    - path: "app/api/**/*.ts"
+      instructions: "Review API security, error handling, rate limiting, and data validation"
+    - path: "tests/**/*.test.ts"
+      instructions: "Verify test coverage and quality"
+chat:
+  auto_reply: true
